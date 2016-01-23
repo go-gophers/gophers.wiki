@@ -1,1 +1,1 @@
-Welcome to the gophers wiki!
+[[logo.png]]
